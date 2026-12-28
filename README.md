@@ -2,7 +2,7 @@
 
 A Windows desktop tool, written in C#, that reads JavaScript code and points out possible security vulnerabilities. It was developed as my bachelor thesis in Informatics Engineering (Instituto Politécnico de Bragança, 2023-2024).
 
-**[Read the thesis in English (PDF)](thesis-en)** (translated from the Portuguese original)
+**[Read the thesis in English (PDF)](docs/thesis-en.pdf)** (translated from the Portuguese original)
 
 ## What it does
 
@@ -22,11 +22,15 @@ It looks for nine types of vulnerability:
 
 ## How it works
 
-The code is parsed into an Abstract Syntax Tree (AST) with [Esprima](https://esprima.org) and [Jint](https://github.com/sebastienros/jint). The tool goes through the tree with the visitor pattern and applies a set of rules for each type of vulnerability. For XSS, for example, it also checks whether a variable was passed to a known sanitising function before it is used.
+For XSS, the code is parsed into an Abstract Syntax Tree (AST) with [Esprima](https://github.com/sebastienros/esprima-dotnet). The tool goes through the tree with the visitor pattern, looks for dangerous assignments and calls, and checks whether a variable was passed to a known sanitising function. The other eight types are found with a syntactic search, using regular expressions.
 
 <p align="center">
   <img src="docs/images/main-window.png" alt="Main window with the options to analyse a GitHub repository, a file or a folder" width="260">
 </p>
+
+## Run it
+
+You need Windows and the .NET 8 SDK. Open `JavaScriptDetector.sln` in Visual Studio 2022 and press **Start**, or run `dotnet run` in the project folder.
 
 ## Results
 
