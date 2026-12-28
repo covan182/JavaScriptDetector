@@ -2,11 +2,7 @@
 
 A Windows desktop tool, written in C#, that reads JavaScript code and points out possible security vulnerabilities. It was developed as my bachelor thesis in Informatics Engineering (Instituto Politécnico de Bragança, 2023-2024).
 
-**[Read the thesis in English (PDF)](docs/thesis-en.pdf)** (translated from the Portuguese original)
-
-<p align="center">
-  <img src="docs/images/report-example.png" alt="Part of a generated report, with the vulnerable lines highlighted and listed by type, line and risk" width="700">
-</p>
+**[Read the thesis in English (PDF)](thesis-en)** (translated from the Portuguese original)
 
 ## What it does
 
